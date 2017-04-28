@@ -1,5 +1,7 @@
 # Katelyn UI
 
+![Katelyn UI](https://www.stevefenton.co.uk/wp-content/uploads/2017/04/katelyn-ui.png)
+
 ## Settings
 
 ### Address
