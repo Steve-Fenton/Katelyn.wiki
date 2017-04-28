@@ -3,7 +3,7 @@
 Well known for Crawling.
 
 Katelyn is a simple slow-crawler for checking a single root website for crawl errors by following links discovered during the crawl.
-The "slow cralwer" is designed to make light demands on your web server, making no concurrent requests. Additional delay can be added 
+The "slow crawler" is designed to make light demands on your web server, making no concurrent requests. Additional delay can be added 
 to make the crawl even slower if necessary.
 
 You can run Katelyn from the command line:
