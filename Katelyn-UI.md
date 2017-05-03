@@ -24,6 +24,10 @@ The format of the domain file is one domain per line:
 
 How far to crawl within the site. A depth of 1 will crawl the first page only. A depth of 2 will also crawl all internal links found on the first page. A depth of 3 will crawl the next set of links and so on... Katelyn is intelligent enough not to crawl the same page multiple times.
 
+### *New Feature* Store
+
+If you tick this box, the crawled pages will be stored on disk in a timestamped folder. You can then repeat the crawl at a later date, then drag the two folders into your favourite diff tool (i.e. WinMerge) to see changes between the two crawls.
+
 ### Start
 
 Starts the crawl process.
