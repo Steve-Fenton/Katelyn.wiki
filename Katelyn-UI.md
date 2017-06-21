@@ -2,6 +2,8 @@
 
 ![Katelyn UI](https://www.stevefenton.co.uk/wp-content/uploads/2017/04/katelyn-ui.png)
 
+The Katelyn UI gives you a simple way to run a crawl but entering a web address. The crawl results and timings are displayed in a sortable grid, and errors are collected for review in a separate tab.
+
 ## Settings
 
 ### Address
