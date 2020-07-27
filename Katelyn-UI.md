@@ -36,7 +36,7 @@ A regular expression to use when crawling to find instances of some text on the 
 
 For example, to find all instances in attributes (links, images, scripts, etc) of ```www.example.com/any/path/here```:
 
-    ```(www\.example\.com\/.*?)"```
+    (www\.example\.com\/.*?)"
 
 This example matches up to a trailing quote, so a match in plain text wouldn't be found - but you could find those if you wanted to by adjusting the expression. The only limit is your ability to find or write a regular expression.
 
